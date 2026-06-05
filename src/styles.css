@@ -743,44 +743,95 @@ a {
   }
 }
 
+@media (max-width: 768px) {
+  /* Disable pointer events on Canvas to prevent touch-scroll hijack on mobile */
+  .scene-panel canvas {
+    pointer-events: none !important;
+  }
+}
+
 @media (max-width: 680px) {
+  /* Floating / Compact Glass Navigation for mobile */
   .top-nav {
-    padding: 12px 18px;
+    padding: 10px 14px;
+    margin: 8px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(248, 250, 252, 0.08);
+    position: sticky;
+    top: 8px;
+    left: 8px;
+    right: 8px;
+    background: rgba(9, 13, 22, 0.9);
+    backdrop-filter: blur(24px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 8px;
+  }
+
+  .nav-brand {
+    font-size: 1.05rem;
+  }
+
+  .nav-socials {
+    gap: 8px;
   }
 
   .nav-links {
     order: 3;
     width: 100%;
     justify-content: space-between;
-    margin-top: 6px;
-    padding-top: 10px;
+    margin-top: 4px;
+    padding-top: 8px;
     border-top: 1px solid rgba(248, 250, 252, 0.06);
+  }
+  
+  .nav-links a {
+    font-size: 0.85rem;
   }
 
   .hero {
     min-height: auto;
-    padding-top: 34px;
-    gap: 36px;
+    padding: 24px 18px 48px;
+    gap: 24px;
   }
 
   .hero h1 {
-    font-size: 2.8rem;
+    font-size: clamp(2.2rem, 10vw, 3.4rem);
+    line-height: 1.0;
+  }
+
+  .hero h2 {
+    font-size: 1.35rem;
+    margin-bottom: 14px;
   }
 
   .hero-actions {
-    gap: 10px;
+    gap: 8px;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .primary-btn,
+  .ghost-btn {
+    width: 100%;
   }
 
   .hero-social-links {
     margin-left: 0;
     width: 100%;
-    margin-top: 10px;
+    justify-content: center;
+    margin-top: 6px;
   }
 
   .quick-stats {
     grid-template-columns: 1fr;
+    margin-top: 24px;
+  }
+
+  .quick-stats span {
+    min-height: 70px;
+    padding: 12px;
   }
 
   .skill-grid,
@@ -789,23 +840,43 @@ a {
   }
 
   .scene-panel {
-    aspect-ratio: 1 / 1;
-    min-height: 300px;
+    aspect-ratio: 1.1 / 1;
+    min-height: 280px;
   }
 
   .content-band,
   .two-column {
-    padding-bottom: 54px;
-    padding-top: 54px;
+    padding-bottom: 42px;
+    padding-top: 42px;
+  }
+
+  /* Prevent text clip on narrow viewports for project buttons */
+  .project-actions {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .project-btn {
+    padding: 10px;
+    font-size: 0.82rem;
   }
 
   .cert-card {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
+    padding: 14px;
+  }
+
+  .cert-info h4 {
+    white-space: normal; /* Allow title to wrap instead of clipping */
+    font-size: 0.88rem;
   }
 
   .cert-verify-link {
     align-self: flex-end;
+    width: 100%;
+    justify-content: center;
+    padding: 8px;
   }
 }
