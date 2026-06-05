@@ -267,7 +267,7 @@ function App() {
           <div className="quick-stats">
             <span>
               <strong>150+</strong>
-              DSA Problems
+              DSA Problem
             </span>
             <span>
               <strong>MERN</strong>
@@ -285,7 +285,7 @@ function App() {
       </section>
 
       <section className="content-band" id="skills">
-        <SectionTitle icon={Code2} label="Technical Strengths" title="Skills Recruiters Can Scan Fast" />
+        <SectionTitle icon={Code2} label="Technical Strengths" title="Technical Skills" />
         <div className="skill-grid">
           {skillGroups.map(({ title, icon: Icon, items }) => (
             <article key={title} className="skill-card">
@@ -304,7 +304,7 @@ function App() {
       </section>
 
       <section className="content-band muted" id="projects">
-        <SectionTitle icon={Rocket} label="Project Work" title="Resume Projects" />
+        <SectionTitle icon={Rocket} label="Project Work" title="Projects" />
         <div className="project-grid">
           {projects.map((project) => (
             <article key={project.name} className="project-card">
