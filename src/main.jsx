@@ -59,6 +59,11 @@ const profile = {
 };
 
 const skillGroups = [
+  {
+    title: "Core Subjects",
+    icon: BookOpen,
+    items: ["Data Structures", "Database Management Systems (DBMS)", "Operating Systems (OS)"],
+  },
   { title: "Languages", icon: Code2, items: ["C++", "JavaScript", "Java"] },
   { title: "Frameworks", icon: Server, items: ["React.js", "Node.js", "Express.js"] },
   { title: "Databases", icon: Database, items: ["MongoDB", "MySQL"] },
@@ -409,6 +414,28 @@ function App() {
           </span>
         </aside>
       </section>
+
+      <footer className="portfolio-footer">
+        <div className="footer-content">
+          <p className="footer-copyright">
+            &copy; {new Date().getFullYear()} {profile.name}. All rights reserved.
+          </p>
+          <p className="footer-credit">
+            Created with ⚡ by <span className="highlight">{profile.name}</span>
+          </p>
+          <div className="footer-links">
+            <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <Github size={18} />
+            </a>
+            <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <Linkedin size={18} />
+            </a>
+            <a href={`mailto:${profile.email}`} aria-label="Email">
+              <Mail size={18} />
+            </a>
+          </div>
+        </div>
+      </footer>
     </main>
   );
 }
